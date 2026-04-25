@@ -1,0 +1,10 @@
+- name: Hello Dosto
+  hosts: servers
+  become: yes
+
+  vars:
+    my_name: Priyanshu
+
+  tasks:
+    - name: Greet user
+      command: echo "Hello {{ my_name }}"

@@ -1,0 +1,12 @@
+# SSH keys
+.ssh/
+*.pem
+
+# Ansible secrets
+vault_password.txt
+
+# Swap files
+*.swp
+
+# History files
+.bash_history

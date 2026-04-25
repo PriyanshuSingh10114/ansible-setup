@@ -1,0 +1,22 @@
+- name: Setup Nginx with Custom File
+  hosts: servers
+  become: yes
+
+
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: present
+    - name: Copy the custom HTML File
+      copy:
+        src: index.html
+        dest: /var/www/html
+    - name: Restart Nginx
+      service:
+        name: nginx
+        state: reloaded
+    - name: Enable Nginx
+      service:
+        name: nginx
+        enabled: true
