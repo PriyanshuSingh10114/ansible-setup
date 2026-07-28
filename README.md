@@ -2,6 +2,7 @@
 
     Reduce the time to market by faster configurations.
     we need to have a scalable approach to manage multiple servers.
+    Push based mechanism - agentless
 
 # Alternates to Ansible
 
